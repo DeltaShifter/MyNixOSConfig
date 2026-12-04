@@ -13,7 +13,7 @@
       nixsync = "git -C $HOME/.MyNixConf add -A && git -C $HOME/.MyNixConf commit -m \"Update $(date +'%Y-%m-%d %H:%M:%S')\" &&  git -C $HOME/.MyNixConf push";
       nixpull = "git -C $HOME/.MyNixConf pull";
       nixcachix = ''nix path-info -r /run/current-system | cachix push dale-nix-cachix'';
-      proxyon = "export http_proxy=http://127.0.0.1:20172 https_proxy=http://127.0.0.1:20172 && curl -I --connect-timeout 3 https://www.google.com";
+      proxyon = "export http_proxy=http://127.0.0.1:20170 https_proxy=http://127.0.0.1:20170 && curl -I --connect-timeout 3 https://www.google.com";
       ff = "fastfetch --config kylin.jsonc";
       dsh-web = "npx -p @deepseek-ai/dsh -c 'node --expose-internals \$(readlink -f \$(which dsh)) web'";
 
