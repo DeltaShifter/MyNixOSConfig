@@ -2,6 +2,8 @@
 spawn-at-startup "dms" "run"
 spawn-at-startup "udiskie" "--smart-tray"
 
+prefer-no-csd
+
   // 窗口规则
   // 总体设置窗口圆角并关掉窗口背景填充方便透明
 window-rule {
@@ -50,7 +52,6 @@ window-rule {
     }
     
 }
-
 
 
 layer-rule {
