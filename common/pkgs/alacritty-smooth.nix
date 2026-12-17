@@ -43,7 +43,7 @@ rustPlatform.buildRustPackage {
     repo = "alacritty";
     rev = "all-patches"; # 对应 PKGBUILD 的 branch=all-patches
     # 这里的 hash 需要你在构建报错时更新，或使用 nix-prefetch-github 获取
-    hash = "sha256-iwhUgY8hIAdnu+z7f7VFDMe+uiTLxY3h4D3KMY+jgPc=";
+    hash = "sha256-xO19/BLl/fRcpUg+WxkIfYNnWbxLdqcfazoQm783R38=";
   };
 
   # 注意：更改源码后，必须更新此 hash

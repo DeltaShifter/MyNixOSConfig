@@ -24,9 +24,11 @@
   # services.v2raya.enable = true;
   # services.v2raya.cliPackage = pkgs.xray;
 
-  services.scx = {
+  services.scx-loader = {
     enable = true;
-    scheduler = "scx_rusty";
+    config = {
+      default_sched = "scx_rusty";
+    };
   };
 
   programs.thunar = {
