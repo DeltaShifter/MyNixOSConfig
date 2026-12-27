@@ -69,7 +69,6 @@
     kitty
     kitty-img
     kitty-themes
-    nur.repos.chillcicada.ttf-wps-fonts
     android-tools
     btop
     vim
@@ -91,6 +90,9 @@
     bibata-cursors-translucent
     xray
     v2rayn
+    sing-box
+    sing-geoip
+    sing-geosite
     gparted
     google-chrome
     microsoft-edge
@@ -122,7 +124,7 @@
     lx-music-desktop
     protonplus
     _7zip-zstd-rar
-    nur.repos.XiaoXioe.ghost-downloader-3
+    # nur.repos.XiaoXioe.ghost-downloader-3
     tlp
     nodejs_26
     pnpm

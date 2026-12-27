@@ -1,7 +1,7 @@
 { config, pkgs, inputs, lib, pkgs-stable, ... }:
 
 {
-  programs.dms-shell = {
+  programs.dux-shell = {
     enable = true;
 
     systemd = {
@@ -10,23 +10,11 @@
     };
   };
 
-  services.displayManager.dms-greeter = {
+  services.displayManager.dux-greeter = {
     enable = true;
     compositor.name = "niri"; # Or "hyprland" or "sway"
   };
 
   services.upower.enable = true;
-
-  # environment.systemPackages = [
-  # pkgs.qt6.qtwebsockets
-  # pkgs.qt6.qtbase
-  # inputs.dms.packages.${pkgs.stdenv.hostPlatform.system}.default
-  # ];
-
-  # environment.variables = {
-  # QML2_IMPORT_PATH = [
-  # "${pkgs.qt6.qtwebsockets}/lib/qt-6/qml"
-  # ];
-  # };
 
 }
