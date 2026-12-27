@@ -90,6 +90,7 @@
     bibata-cursors-translucent
     xray
     v2rayn
+    v2raya
     sing-box
     sing-geoip
     sing-geosite
